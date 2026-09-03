@@ -1,0 +1,11 @@
+{
+  "buildCommand": "expo export -p web",
+  "outputDirectory": "dist",
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/((?!_expo|_vercel|assets|favicon\\.ico|metadata\\.json).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
